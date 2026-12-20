@@ -2,7 +2,7 @@
 
 Esta guía explica, en orden, todo lo que se hizo para cerrar la presentación de Casa Sotol (diciembre de 2026): planos, presupuesto, renders, dibujos con contexto, lámina, booklet y textos. Está escrita para que cualquiera pueda repetir el proceso en su propio proyecto, con o sin Claude. En cada paso viene qué se busca, qué se necesita, cómo se hace, con qué valores, cómo se revisa y qué errores cometimos para que no los repitas.
 
-**El proyecto de ejemplo:** casa de dos niveles en esquina dentro de un fraccionamiento en Santa Rosa Jáuregui, Querétaro. Terreno de 256.75 m², 285.31 m² construidos, muros de block con castillos y losas de vigueta y bovedilla. Su idea rectora es un patio a doble altura con un mezquite bajo domos que da luz y vista de naturaleza al interior.
+**El proyecto de ejemplo:** casa de dos niveles en esquina dentro de un fraccionamiento en Querétaro, México. Terreno de 256.75 m², 285.31 m² construidos, muros de block con castillos y losas de vigueta y bovedilla. Su idea rectora es un patio a doble altura con un mezquite bajo domos que da luz y vista de naturaleza al interior.
 
 **Software usado:** AutoCAD (plano original), Archicad 29 (modelo y planos), Twinmotion 2027.1 (renders), Photoshop/Illustrator (dibujos), Excel (presupuesto). Computadora con 16 GB de RAM.
 
