@@ -51,4 +51,4 @@ skills-arquitectura/
 
 - Skills de `skills/` y `auditoria/humanizador-personal/`: CSR (github.com/CSRCesar). El humanizador se basa en la guía "Signs of AI writing" de Wikipedia (WikiProject AI Cleanup), adaptada al español.
 - `auditoria/anthropic-design/`: copia de las skills del plugin "design" de Anthropic, del repositorio público [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), bajo licencia Apache 2.0 (ver su `LICENSE`). No se modificaron.
-- Todo lo demás de este repositorio (skills propias, guía, prompts y plantillas) se comparte bajo la licencia [Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE): puedes usarlo, copiarlo y adaptarlo, incluso con fines comerciales, siempre que des crédito a César Saldívar Rosas (CSR) y enlaces a la licencia.
+- Todo lo demás de este repositorio (skills propias, guía, prompts y plantillas) se comparte bajo la licencia [Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE): puedes usarlo, copiarlo y adaptarlo, incluso con fines comerciales, siempre que des crédito a CSR (github.com/CSRCesar) y enlaces a la licencia.
