@@ -37,7 +37,9 @@ skills-arquitectura/
     └── ficha-del-proyecto.md             la ficha que llena la entrevista
 ```
 
-## Reglas de trabajo que traen todas
+## Reglas de trabajo
+
+Estas reglas van completas en `proyecto-arquitectonico`, que es por donde se empieza. Las demás skills traen las que les tocan; si usas una sola por separado, dile a Claude que siga esta lista.
 
 - Español sencillo, sin términos de programación.
 - Nada se publica, envía, borra, descarga ni instala sin el sí del usuario.
@@ -45,7 +47,7 @@ skills-arquitectura/
 - Se trabaja en copias con versión (v1, v2...) y nunca sobre los originales.
 - Cada proyecto lleva su propia identidad gráfica.
 - Siempre se pregunta qué reglamento usar y con qué método cotizar.
-- La estructura y las instalaciones son preliminares: para construir las revisan y firman un DRO y los especialistas.
+- La estructura, los detalles constructivos y las instalaciones son preliminares: para construir las revisan y firman un DRO y los especialistas.
 
 ## Créditos y licencias
 

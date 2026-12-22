@@ -1,6 +1,6 @@
 ---
 name: proyecto-arquitectonico
-description: Arranca y dirige un proyecto de arquitectura (escolar o de cliente): entrevista a fondo, alcance a elegir, identidad propia, plan por dependencias y auditoría antes de mostrar.
+description: "Arranca y dirige un proyecto de arquitectura (escolar o de cliente): entrevista a fondo, alcance a elegir, identidad propia, plan por dependencias y auditoría antes de mostrar."
 ---
 
 # Proyecto arquitectónico: entrevista, alcance y plan

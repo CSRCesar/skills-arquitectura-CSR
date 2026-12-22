@@ -18,10 +18,12 @@ Genera las láminas estructurales/constructivas de una vivienda a partir de su p
 
 ## Fase 0. Preguntar antes de dibujar (obligatoria)
 
-Nunca supongas el sistema constructivo. Antes de cualquier dibujo:
+Nunca supongas el sistema constructivo. Los valores que aparecen abajo como "por defecto" son propuestas para que el usuario las confirme. Antes de cualquier dibujo:
 
 1. Lee la planta base: capas, bloques, muros, vanos, ejes, cotas y niveles. Haz una lista de lo que encontraste: dimensiones generales, número de niveles, dobles alturas, escalera, cubos de luz, terrazas y bloques que no reconozcas.
-2. Pregunta con AskUserQuestion, en tandas de hasta 4 preguntas. Pon la opción recomendada primero y explica en la pregunta qué viste en la planta. Si el usuario no está, toma la opción más común, escríbela como supuesto en la lámina y en el resumen.
+2. Pregunta en tandas de hasta 4 preguntas con opciones para elegir. Pon la opción recomendada primero y explica en la pregunta qué viste en la planta. Si el usuario no contesta:
+   - No elijas por él nada estructural: sistema constructivo, cimentación, datos del terreno, armados, concretos ni acero. Deja en espera las láminas que dependan de eso y avanza con lo demás (leer la planta, ejes, muros y vanos).
+   - En lo que no afecta la estructura (formato, rotulación), usa el valor por defecto y anótalo como supuesto en la lámina y en el resumen.
 3. Pregunta solo lo que aplique a las láminas pedidas, y no repitas lo que ya esté contestado o se vea en la planta.
 4. Pregunta por todo bloque o símbolo ambiguo; no lo interpretes. Ejemplo: unas líneas en triángulo resultaron ser una ventana oscilobatiente, no escalones.
 
@@ -93,6 +95,7 @@ Cada lámina lleva:
 - Planta a 1:50 (o 1:40 si cabe) con ejes, cotas, claves de elementos y marcas de corte.
 - Detalles a 1:10 o 1:20 en cm, con armados, recubrimientos y escuadras.
 - Notas generales.
+- Nota visible: "Preliminar. No usar para construir sin revisión y firma de un DRO y del especialista en estructuras". Si no hay estudio de suelo, dilo también.
 - Tabla de cuantificación de la lámina.
 
 Dibuja los muros de block hilada por hilada, no con un sombreado.
@@ -129,7 +132,7 @@ Compara contra el ejemplo de referencia si lo hay. Haz la lista de lo que falta 
 ## Fase 3. Salidas
 
 - DXF (R12) con capas por elemento (E-MUROS, E-CASTILLOS, E-DALAS, E-COTAS…) y PDF por lámina, más un PDF combinado.
-- Versión de una sola lámina, si la pidieron. Al cambiar cualquier detalle, actualiza siempre las dos versiones (separada y de una lámina) y los PDF combinados. No dejes copias viejas.
+- Versión de una sola lámina, si la pidieron. Al cambiar cualquier detalle, actualiza siempre las dos versiones (separada y de una lámina) y los PDF combinados. Antes de reemplazar, guarda la versión anterior con su número en `VERSIONES ANTERIORES\`; en la carpeta principal queda solo la vigente. No borres ninguna versión sin el sí del usuario.
 - Para cambios grandes, muestra una vista previa (PNG) y espera el visto bueno antes de reemplazar.
 - Si AutoCAD tiene el DXF abierto, el archivo está bloqueado. Pide cerrarlo (o ciérralo sin guardar, con permiso) antes de sobrescribir.
 - Entrega en la carpeta del usuario y conserva la estructura `PDF\` y `VERSION UNA LAMINA\`.
@@ -161,4 +164,4 @@ Compara contra el ejemplo de referencia si lo hay. Haz la lista de lo que falta 
 
 ## Cierre
 
-Di en pocas líneas qué láminas se generaron, dónde quedaron, qué supuestos se tomaron y qué preguntas quedan abiertas. No repitas el contenido de las láminas.
+Di en pocas líneas qué láminas se generaron, dónde quedaron, qué supuestos se tomaron y qué preguntas quedan abiertas. Recuerda que son preliminares y que las revisa y firma un DRO. No repitas el contenido de las láminas.

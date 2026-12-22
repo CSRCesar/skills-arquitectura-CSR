@@ -7,6 +7,8 @@ description: "Produce un recorrido arquitectónico animado en Blender (tomas por
 
 Usar cuando pidan un video/recorrido/walkthrough de un proyecto ya montado en Blender. Se apoya en `sketchup-a-blender-render` (MCP, timers) y conserva la iluminación vigente (p. ej. golden de la última fase) en una copia del `.blend` (`... - RECORRIDO N.blend`).
 
+Los tiempos y valores salieron de una sola computadora: confirma versión de Blender, tarjeta gráfica y carpeta de trabajo, y haz la prueba de velocidad antes de prometer tiempos. Si no tienes alguna herramienta mencionada, usa el equivalente o pide al usuario que haga ese paso. Pide su sí antes de descargar, instalar, publicar, enviar o borrar algo.
+
 ## 1. Conocer el modelo antes de diseñar
 - Listar cámaras existentes (posición, dirección, lente) y bounding boxes por material → ubicar cada espacio.
 - Plano rápido: rejilla de raycasts hacia abajo (≤ ~20 k rayos por llamada) con material/altura → PNG con cuadrícula en metros.
@@ -27,7 +29,7 @@ Usar cuando pidan un video/recorrido/walkthrough de un proyecto ya montado en Bl
 - Prueba de velocidad a 1080p: con 32 muestras, rebotes reducidos (máx 6, difusos 3, glossy 3, transmisión 6) y OIDN FAST la calidad fue igual a 128 muestras. Desactivar motion blur por objeto (`ob.cycles.use_motion_blur=False` salvo cámaras) y usar obturador 0.35.
 - **Renderizar en modo animación por toma** (`render(animation=True)` con el rango de la toma): ~6.4 s/fotograma vs ~9 s fotograma a fotograma. JPEG 95 en `frames/<toma>/f_####.jpg`, `use_overwrite=False` + `use_placeholder=True` para poder reanudar.
 - Cola con timer: por toma → exposición → rango → animación → log JSON; al final el fotograma del logo (still a 96–128 muestras) y guardar.
-- **Exposición:** comprobar que la medición automática varía entre tomas; si devuelve siempre el tope, sustituir la función en el namespace por valores fijos por cámara (interiores ~2.4 con AgX, exteriores con cielo ~1.3–1.5). Revisar fotogramas de cada toma conforme terminan (revisiones con `send_later`; Blender no responde por MCP mientras renderiza).
+- **Exposición:** comprobar que la medición automática varía entre tomas; si devuelve siempre el tope, sustituir la función en el namespace por valores fijos por cámara (interiores ~2.4 con AgX, exteriores con cielo ~1.3–1.5). Revisar fotogramas de cada toma conforme terminan (con revisiones programadas, si la sesión lo permite; Blender no responde por MCP mientras renderiza).
 - Si se reconstruyen las cámaras, volver a crear las auxiliares (p. ej. la del logo).
 
 ## 5. Música
@@ -43,4 +45,4 @@ Pieza instrumental tranquila generada con numpy/scipy (guitarra Karplus-Strong e
 - **Collage 4:5 (1080×1350):** marco PNG con ventanas redondeadas (PIL, Montserrat) sobre: resumen de ~30 s (9 clips de 4 s con `xfade` de 0.5 s) arriba, renders que se funden tarde→noche abajo, recuadro con el logo y texto al pie; música con fundidos; más una portada fija en JPG.
 
 ## Entrega
-MP4 horizontal + derivados con `SendUserFile` y copia en la carpeta del proyecto (`device_commit_files` con el `file_uuid`). Resumir el orden de tomas, las adaptaciones al guion y lo pendiente a criterio del usuario.
+Entregar al usuario el MP4 horizontal y los derivados, con copia en la carpeta del proyecto. Si no se puede copiar directo a su computadora, decirle dónde quedó cada archivo. Resumir el orden de tomas, las adaptaciones al guion y lo pendiente a criterio del usuario.

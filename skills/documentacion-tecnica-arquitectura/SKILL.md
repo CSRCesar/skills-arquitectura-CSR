@@ -5,7 +5,7 @@ description: Planos de gobierno y ejecutivos, estructura e instalaciones prelimi
 
 # Documentación técnica: planos, estructura, instalaciones y costos
 
-Úsala cuando el alcance incluya planos, estructura, instalaciones, presupuesto o programa de obra. Si no existe ficha del proyecto, corre primero `proyecto-arquitectonico`. Español sencillo. Para láminas de detalles constructivos existe la skill `detalles-constructivos`.
+Úsala cuando el alcance incluya planos, estructura, instalaciones, presupuesto o programa de obra. Si no existe ficha del proyecto, corre primero `proyecto-arquitectonico`. Español sencillo. Para láminas de detalles constructivos existe la skill `detalles-constructivos`. Reglas: pide el sí del usuario antes de publicar, enviar, borrar, descargar o instalar; trabaja en copias con versión; no inventes datos.
 
 ## Antes de empezar (preguntas)
 1. ¿Qué juegos? anteproyecto / gobierno / ejecutivo / estructural / instalaciones / presupuesto / programa de obra.

@@ -5,7 +5,7 @@ description: Renders, video, dibujos con contexto, láminas, booklet y textos de
 
 # Presentación arquitectónica: renders, dibujos, láminas, booklet y textos
 
-Úsala cuando el alcance incluya imagen o comunicación de un proyecto. Si no existe ficha del proyecto, corre primero `proyecto-arquitectonico`. Español sencillo, sin términos de programación.
+Úsala cuando el alcance incluya imagen o comunicación de un proyecto. Si no existe ficha del proyecto, corre primero `proyecto-arquitectonico`. Español sencillo, sin términos de programación. Reglas: pide el sí del usuario antes de publicar, enviar, borrar, descargar o instalar; trabaja en copias con versión; no inventes datos.
 
 ## Antes de empezar (preguntas)
 1. ¿Qué piezas? A) renders, B) video, C) dibujos con contexto, D) láminas, E) booklet, F) textos.
