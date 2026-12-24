@@ -2,12 +2,12 @@
 
 Un conjunto de skills para llevar un proyecto de arquitectura de principio a fin con Claude: desde la entrevista inicial y la elección del alcance hasta los planos, el presupuesto, los renders, las láminas y el booklet. Funcionan para proyectos escolares y para clientes reales.
 
-Salieron de cerrar la presentación completa de una casa (Casa Sotol, Querétaro, diciembre de 2026). La guía paso a paso para repetir el proceso por tu cuenta, con valores, revisiones y errores que cometimos, está en [docs/guia-casa-sotol.md](docs/guia-casa-sotol.md).
+Salieron de cerrar la presentación completa de una casa (Casa Sotol, Querétaro, diciembre de 2026). La skill de Archicad salió después, de modelar un edificio de usos mixtos. La guía paso a paso para repetir el proceso por tu cuenta, con valores, revisiones y errores que cometimos, está en [docs/guia-casa-sotol.md](docs/guia-casa-sotol.md).
 
 ## Cómo se usan
 
 1. Empieza siempre con **proyecto-arquitectonico**. Te entrevista a fondo, con opciones para elegir, y arma la ficha del proyecto y el plan.
-2. Según el alcance que elijas, sigue con **documentacion-tecnica-arquitectura** (planos, estructura, instalaciones, costos) o con **presentacion-arquitectonica** (renders, video, dibujos, láminas, booklet, textos).
+2. Según el alcance que elijas, sigue con **documentacion-tecnica-arquitectura** (planos, estructura, instalaciones, costos), con **modelo-bim-archicad** (modelo y láminas en Archicad) o con **presentacion-arquitectonica** (renders, video, dibujos, láminas, booklet, textos).
 3. Antes de enseñar cualquier cosa, Claude la revisa con las skills de **auditoria/**.
 
 Instalación y uso paso a paso: [docs/como-usar.md](docs/como-usar.md).
@@ -21,6 +21,7 @@ skills-arquitectura/
 │   ├── proyecto-arquitectonico/          entrevista, alcance, ficha, plan y auditoría
 │   ├── presentacion-arquitectonica/      renders, video, dibujos con contexto, láminas, booklet, textos
 │   ├── documentacion-tecnica-arquitectura/  planos, estructura, instalaciones, presupuesto, programa de obra
+│   ├── modelo-bim-archicad/              de planos DWG o PDF a modelo y láminas en Archicad, con guiones
 │   ├── detalles-constructivos/           láminas de detalles desde una planta DXF
 │   ├── iluminacion-materiales-archviz/   luz y materiales de render en Blender
 │   ├── recorrido-arquitectonico-blender/ video recorrido en Blender

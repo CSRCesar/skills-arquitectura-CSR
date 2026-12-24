@@ -18,7 +18,18 @@ description: Planos de gobierno y ejecutivos, estructura e instalaciones prelimi
 ## Planos
 - Trabaja en una copia del modelo. Arma las láminas con guiones reproducibles cuando haya conexión directa, para reconstruirlas en cada versión.
 - Un programa pesado a la vez si la RAM es poca. Si el programa se cierra a medias y pide "acceso exclusivo", es el bloqueo del cierre: pedir al usuario que lo abra.
+- Antes de proponer muebles, vegetación, niveles o límites, revisa los planos originales del usuario: si ya los traen, eso manda. Lo que sea propuesta tuya, dilo.
+- Respeta los cambios que el usuario hizo en el modelo: lee el archivo vivo, guarda un respaldo antes de cada ronda, pídele que no lo edite mientras trabajas y avísale al terminar.
 - Cada versión con número (v1, v2...) y PDF completo por juego.
+
+**Para ir rápido (menos rondas):**
+1. Pide todo en un solo mensaje al inicio: planos vigentes, rúbrica, pie de plano y sus datos, material de fachada, con o sin personas, impresión en grises.
+2. Pide también al inicio los permisos que harán falta (carpeta, cerrar y reabrir el programa) y que se cierren otros programas pesados como Blender. Revisa la vigencia de la licencia.
+3. Extrae de una sola vez lo que ya traen los planos originales: muros, muebles, vegetación, autos, banquetas, niveles y límite del predio.
+4. Aplica la lista de auditoría completa al modelo ANTES de publicar la primera versión; no esperes a que el usuario encuentre los errores. Detecta choques y cruces con un guión, no a ojo.
+5. Junta las correcciones del usuario en una sola ronda y publica al final.
+6. Publica solo las láminas que cambiaron, por partes, y une el PDF. Mide la memoria libre y guarda antes. Deja para el final lo pesado: paneles calados, sombras y fachadas.
+7. Reutiliza los guiones, el pie de plano y los símbolos de proyectos anteriores en lugar de rehacerlos.
 
 **Lista de auditoría (lámina por lámina):**
 1. Cadenas de cotas exteriores completas en los 4 lados; cotas interiores de locales y anchos de vanos.
@@ -34,6 +45,16 @@ description: Planos de gobierno y ejecutivos, estructura e instalaciones prelimi
 11. Marcas de corte o detalle que digan en qué lámina está cada detalle; referencias "ver lámina X" correctas tras renumerar.
 12. Sombras de planta suaves o fuera en vistas técnicas.
 13. Coherencia con lámina, booklet, presupuesto y textos (calle, locales, m², materiales).
+14. Muros unidos en esquinas y en T, en todos los niveles; en Archicad las líneas de referencia deben tocarse.
+15. Sin cruces entre elementos: cristales o canceles con columnas, escalera con fachada, losas, barandales. Separar los errores de los apoyos normales de obra.
+16. La losa cubre todo el contorno del nivel de abajo; señalar volados o esquinas sin columna para revisión estructural.
+17. Sótanos: tierra alrededor del muro perimetral y proyección punteada de la planta de arriba, legible y con rótulo.
+18. Planta baja y conjunto: banquetas continuas, con hatch distinto al del césped; árboles y arbustos; niveles que respeten el terreno real; accesos de autos sin escalón (rampa si hay desnivel).
+19. Azotea: contexto en línea tenue y bajadas pluviales.
+20. Muebles en todas las plantas tipo, sin chocar con muros, columnas ni canceles, sin estorbar la entrada ni la circulación; revisar también el giro de puertas y regaderas.
+21. Cortes y alzados ambientados según aplique: muebles en lo cortado, personas para dar escala, autos, vegetación, terreno y contexto.
+22. Lo cortado con relleno gris y las fachadas con sombras; todo legible impreso en negro o escala de grises.
+
 Entrega: lista numerada (lámina, problema, cómo corregir) y, en la ronda siguiente, qué quedó resuelto.
 
 ## Estructura e instalaciones (preliminar)

@@ -1,0 +1,18 @@
+{"prefijo":"DEMO",
+"levels":[{"i":0,"n":"Planta Baja","z":0.0},{"i":1,"n":"Azotea","z":3.15}],
+"capas":{"losas":"Losas","muros":"Muros","columnas":"Columnas","trabes":"Trabes","fachada":"Muro cortina","zonas":"Zonas","ejes":"Ejes"},
+"bim":{
+ "sup":{"DEMO Concreto aparente":[168,166,160,0,"Matte"],"DEMO Aplanado blanco":[240,240,236,0,"Matte"],"DEMO Acero":[120,122,125,0,"Metal"],"DEMO Vidrio":[190,215,220,70,"Glass"]},
+ "bm":{"DEMO Concreto armado":["DEMO Concreto aparente",2400,1.74,880,900,"Estructura"],"DEMO Block":["DEMO Aplanado blanco",1400,0.6,840,500,"Muros"],"DEMO Aplanado":["DEMO Aplanado blanco",1800,0.87,840,300,"Acabado de muros"],"DEMO Acero estructural":["DEMO Acero",7850,50,450,950,"Trabes"],"DEMO Vidrio laminado":["DEMO Vidrio",2500,1.0,840,200,"Cristales"]},
+ "comp":{"DEMO Muro block 18":["Wall",[["DEMO Aplanado",0.015],["DEMO Block",0.15],["DEMO Aplanado",0.015]]]},
+ "perf":{"DEMO Trabe I 30x15":{"uso":"beam","bm":"DEMO Acero estructural","c":[[[-0.075,-0.15],[0.075,-0.15],[0.075,-0.14],[0.004,-0.14],[0.004,0.14],[0.075,0.14],[0.075,0.15],[-0.075,0.15],[-0.075,0.14],[-0.004,0.14],[-0.004,-0.14],[-0.075,-0.14]]]}},
+ "piezas":{"panel":"DEMO Vidrio laminado","marco":"DEMO Acero estructural"}},
+"E":[
+ {"t":"grid","st":0,"lay":"ejes","name":"A","a":[0,-1],"b":[0,5]},
+ {"t":"col","st":0,"lay":"columnas","id":"CO-01","x":0,"y":0,"w":0.3,"z":0,"h":2.95,"bm":"DEMO Concreto armado","sis":"Estructura","org":"Plano"},
+ {"t":"slab","st":1,"lay":"losas","id":"LO-01","top":3.15,"th":0.2,"poly":[[0,0],[6,0],[6,4],[0,4]],"holes":[],"bm":"DEMO Concreto armado","sis":"Entrepisos","org":"Plano"},
+ {"t":"wall","st":0,"lay":"muros","id":"MU-01","a":[0,4],"b":[6,4],"th":0.18,"z":0,"h":2.95,"comp":"DEMO Muro block 18","doors":[{"o":1.5,"w":0.9,"h":2.1}],"sis":"Muros","org":"Plano"},
+ {"t":"wall","st":0,"lay":"muros","id":"MU-02","a":[6,0],"b":[6,4],"arc":-0.4,"th":0.18,"z":0,"h":2.95,"comp":"DEMO Muro block 18","sis":"Muros","org":"Supuesto"},
+ {"t":"beam","st":0,"lay":"trabes","id":"TR-01","a":[0,0],"b":[6,0],"top":2.95,"perf":"DEMO Trabe I 30x15","sis":"Estructura","org":"Supuesto"},
+ {"t":"cw","st":0,"lay":"fachada","id":"MC-01","pts":[[0.2,0],[5.8,0]],"z":0,"h":2.6,"sis":"Fachada","org":"Plano"},
+ {"t":"zone","st":0,"lay":"zonas","id":"ZO-01","name":"LOCAL","num":"0.01","poly":[[0.1,0.1],[5.9,0.1],[5.9,3.9],[0.1,3.9]],"sis":"Locales","org":"Plano"}]}
